@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.pdf
+.vscode/
+chest_xray/
+chest_xray_test/
+resultats_anis/
+archive*
+sauvegarde*/
